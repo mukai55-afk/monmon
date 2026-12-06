@@ -236,6 +236,77 @@ input:focus-visible {
   font-size: .82rem;
 }
 
+.header-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.youtube-button {
+  background: var(--accent);
+  color: #fff;
+}
+
+.youtube-button:hover {
+  background: #005d67;
+}
+
+.youtube-button .play-icon {
+  width: 20px;
+  height: 20px;
+  background: rgba(255, 255, 255, .17);
+  color: #fff;
+}
+
+.youtube-page .video-link {
+  grid-template-columns: minmax(0, 1fr) 24px;
+  min-height: 54px;
+}
+
+.youtube-page .read-listen {
+  margin-top: 32px;
+}
+
+.youtube-page .read-listen > h2 {
+  margin-bottom: 12px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--line);
+}
+
+.reading-columns {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.reading-list {
+  min-width: 0;
+  scroll-margin-top: 16px;
+}
+
+.reading-list h3 {
+  margin: 0 0 8px;
+  color: var(--heading);
+  font-size: 1rem;
+}
+
+.reading-list .book-list {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.reader-level {
+  display: inline-block;
+  margin-inline-start: .3em;
+  padding: 0 5px;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  background: #f3f9fa;
+  color: var(--accent);
+  font-size: .75rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
 @media (max-width: 640px) {
   .page-shell {
     width: calc(100% - 28px);
@@ -244,4 +315,5 @@ input:focus-visible {
 
   h1 { font-size: 1.8rem; }
   .book-list { grid-template-columns: minmax(0, 1fr); }
+  .reading-columns { grid-template-columns: minmax(0, 1fr); }
 }
